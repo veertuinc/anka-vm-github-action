@@ -25,7 +25,7 @@ async function run(core, io, hostCommandOptions, ankaCustomVMLabel, ankaVmTempla
       if (ankaCpDisabledInput) {
         ankaCpDisabled = true
       }
-    } catch (error) {
+    } catch {
       console.log(`NOTICE: anka cp command not found (Anka versions <= 2.2.3); using legacy mount method`);
       ankaCpDisabled = true
     }
