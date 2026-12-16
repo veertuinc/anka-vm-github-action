@@ -35,7 +35,7 @@
     "@actions/core": "^3.0.1",
     "@actions/exec": "^3.0.0",
     "@actions/io": "^3.0.2",
-    "acorn": "^8.19.0"
+    "acorn": "^8.19.2"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
